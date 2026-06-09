@@ -34,6 +34,11 @@ This project analyzes unemployment trends in India using Python. The dataset con
 * Haryana and Tripura recorded higher unemployment rates.
 * Northern regions showed higher average unemployment compared to western regions.
 
+## Conclusion
+
+This project analyzed unemployment trends in India during 2020 using Python. Through data cleaning, exploration, and visualization, key unemployment patterns were identified across states and regions. The analysis showed a significant rise in unemployment during the COVID-19 lockdown period, followed by a gradual recovery in later months. The project demonstrates how Python and data visualization techniques can be used to extract meaningful insights from real-world datasets.
+
+
 ## Author
 
 Alan Jaison
